@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#09070d" />
+  <title>BOSS HUB — FPS Control Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main class="shell">
+    <nav class="topbar">
+      <a class="brand" href="#" aria-label="BOSS HUB home">
+        <span class="brand-mark">BH</span>
+        <span>
+          <strong>BOSS HUB</strong>
+          <small>PERFORMANCE CENTER</small>
+        </span>
+      </a>
+      <div class="system-status"><span class="status-dot"></span><span>SYSTEM READY</span></div>
+      <button class="icon-button" id="themeButton" aria-label="Toggle glow">◈</button>
+    </nav>
+
+    <section class="hero">
+      <div>
+        <p class="eyebrow"><span></span> PERFORMANCE DASHBOARD</p>
+        <h1>BOOST YOUR<br /><em>FPS</em> EXPERIENCE</h1>
+        <p class="hero-copy">ชุดเครื่องมือจำลองเพื่อปรับแต่งประสบการณ์การเล่นเกม พร้อมภาพรวมระบบแบบเรียลไทม์</p>
+      </div>
+      <div class="fps-card">
+        <div class="fps-ring"><div class="fps-value"><strong id="fpsValue">144</strong><span>FPS</span></div></div>
+        <div class="fps-meta"><span>FRAME RATE</span><strong id="fpsStatus">EXCELLENT</strong></div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="System information">
+      <article><span class="stat-icon">◫</span><div><small>CPU USAGE</small><strong id="cpuValue">38%</strong></div><div class="mini-bar"><i style="--value:38%"></i></div></article>
+      <article><span class="stat-icon">◆</span><div><small>MEMORY</small><strong id="memoryValue">6.2 GB</strong></div><div class="mini-bar"><i style="--value:62%"></i></div></article>
+      <article><span class="stat-icon">⌁</span><div><small>PING</small><strong id="pingValue">24 MS</strong></div><div class="mini-bar"><i style="--value:24%"></i></div></article>
+    </section>
+
+    <section class="content-grid">
+      <div class="menu-panel">
+        <div class="panel-heading"><div><p class="eyebrow"><span></span> QUICK ACTIONS</p><h2>Performance tools</h2></div><span class="count">06</span></div>
+        <div class="action-grid">
+          <button class="action-card" data-action="กำลังจำลองการตรวจสอบงานพื้นหลัง"><span class="action-number">01</span><span class="action-icon">⌁</span><div><strong>Background Killer</strong><small>Background process</small></div><span class="arrow">→</span></button>
+          <button class="action-card" data-action="กำลังตรวจสอบแอปที่ไม่มีการใช้งาน"><span class="action-number">02</span><span class="action-icon">◉</span><div><strong>App Manager</strong><small>Close by process name</small></div><span class="arrow">→</span></button>
+          <button class="action-card" data-action="พื้นที่ชั่วคราวได้รับการตรวจสอบ"><span class="action-number">03</span><span class="action-icon">▱</span><div><strong>Temp Cleaner</strong><small>Clean temporary files</small></div><span class="arrow">→</span></button>
+          <button class="action-card" data-action="กำลังจำลองการรีเฟรช DNS"><span class="action-number">04</span><span class="action-icon">◎</span><div><strong>DNS Flush</strong><small>Refresh network cache</small></div><span class="arrow">→</span></button>
+          <button class="action-card" id="graphicsButton"><span class="action-number">05</span><span class="action-icon">▧</span><div><strong>Graphics Settings</strong><small>Performance mode guide</small></div><span class="arrow">→</span></button>
+          <button class="action-card" data-action="กำลังเตรียมรายชื่องานระบบ"><span class="action-number">06</span><span class="action-icon">≡</span><div><strong>System Monitor</strong><small>View active processes</small></div><span class="arrow">→</span></button>
+        </div>
+      </div>
+
+      <aside class="profile-panel">
+        <div class="profile-head"><span>PROFILE</span><span class="live-tag">LIVE</span></div>
+        <div class="orb"><span>⚡</span></div>
+        <h3>ULTIMATE MODE</h3><p>Highest performance preset</p>
+        <div class="toggle-row"><span>Optimizations</span><button class="toggle is-on" id="optimizationToggle" aria-pressed="true"><i></i></button></div>
+        <div class="toggle-row"><span>Performance monitor</span><button class="toggle is-on" id="monitorToggle" aria-pressed="true"><i></i></button></div>
+        <button class="apply-button" id="applyButton">APPLY PROFILE <span>→</span></button>
+      </aside>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"><span class="toast-icon">✓</span><span id="toastText">Ready</span></div>
+  <script src="script.js"></script>
+</body>
+</html>
